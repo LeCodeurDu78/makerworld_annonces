@@ -1,0 +1,98 @@
+[
+  {
+    "nom": "Support rack 10 pouces 1U pour switch Ubiquiti UniFi USW-Lite-8-PoE",
+    "lien_modele_3d": "https://makerworld.com/en/models/775127-ubiquiti-unifi-usw-lite-8-poe-10-inch-rack-mount",
+    "prix_vente_euros": 15,
+    "matiere": "PLA",
+    "images": [],
+    "description": "Support de fixation 1U sur-mesure pour intégrer votre switch Ubiquiti UniFi USW-Lite-8-PoE dans une baie réseau / mini-rack 10 pouces (compatible DeskPi RackMate, Lab Rax, etc.).\n\nIdéal pour ranger proprement votre switch PoE dans votre installation homelab sans étagère encombrante.\n\n✅ Caractéristiques :\n- Matière : PLA résistant à la chaleur (recommandé pour ce switch PoE qui chauffe en charge) avec base renforcée.\n- Format : 1U standard pour rack 10 pouces.\n- Installation ultra-simple par glissement, maintien ferme et sans jeu.\n\n(Switch UniFi USW-Lite-8-PoE et visserie rack non inclus). Envoi rapide et soigné via Mondial Relay."
+  },
+  {
+    "nom": "Support rack 10 pouces 1U pour Ubiquiti UniFi Cloud Key Gen2 Plus (UCK-G2-PLUS)",
+    "lien_modele_3d": "https://makerworld.com/en/models/2732617-1u-10in-rack-insert-for-unifi-cloud-key-plus-gen-2",
+    "prix_vente_euros": 15,
+    "matiere": "PLA",
+    "images": [],
+    "description": "Façade / support rack 10 pouces 1U conçu spécifiquement pour le contrôleur Ubiquiti UniFi Cloud Key Gen2 Plus (UCK-G2-PLUS).\n\nDonnez à votre Cloud Key une intégration propre et professionnelle dans votre mini-baie réseau tout en conservant l'accès à l'écran et aux connectiques.\n\n✅ Caractéristiques :\n- Matière : PLA haute tenue thermique (le boîtier aluminium du Cloud Key Gen2 Plus montant naturellement en température).\n- Format : 1U pour baie 10 pouces.\n- Ajustement précis et finition soignée.\n\n(Cloud Key Gen2 Plus et rack non inclus). Envoi rapide via Mondial Relay."
+  },
+  {
+    "nom": "Support rack 10 pouces 1U pour UniFi Cloud Gateway Ultra / UCG-Max / UXG-Max",
+    "lien_modele_3d": "https://makerworld.com/en/models/783611-10-unifi-rack-mount-uxg-max-ucg-ultra-ucg-max",
+    "prix_vente_euros": 15,
+    "matiere": "PLA",
+    "images": [],
+    "description": "Support de fixation 1U sur-mesure pour intégrer votre passerelle Ubiquiti UniFi Cloud Gateway Ultra (UCG-Ultra), UCG-Max ou UXG-Max dans une baie réseau 10 pouces (compatible DeskPi RackMate, Lab Rax, etc.).\n\n✅ Caractéristiques :\n- Matière : PLA haute résistance thermique (indispensable car les passerelles UCG-Max/Ultra chauffent en fonctionnement continu).\n- Format : 1U standard pour rack 10 pouces.\n- Ajustement précis avec version disponible avec emplacements Keystone en façade pour ramener vos câbles réseau proprement à l'avant.\n\n(Passerelle UniFi, keystones et rack non inclus). Envoi rapide et soigné via Mondial Relay."
+  },
+  {
+    "nom": "Support rack 10 pouces 1U pour UniFi Cloud Gateway Fiber (UCG-Fiber)",
+    "lien_modele_3d": "https://makerworld.com/en/models/2944966-unifi-cloud-gateway-fiber-10in-rack-mount",
+    "prix_vente_euros": 15,
+    "matiere": "PLA",
+    "images": [],
+    "description": "Support rack 10 pouces 1U conçu spécifiquement pour la passerelle fibre Ubiquiti UniFi Cloud Gateway Fiber (UCG-Fiber).\n\nPermet d'intégrer proprement votre routeur fibre 10G dans votre mini-baie homelab avec un maintien ferme et une bonne circulation d'air.\n\n✅ Caractéristiques :\n- Matière : PLA résistant à la chaleur des équipements réseau.\n- Format : 1U pour rack 10 pouces.\n- Finition soignée et robuste.\n\n(Passerelle UCG-Fiber et visserie rack non incluses). Envoi rapide par Mondial Relay."
+  },
+  {
+    "nom": "Support rack 10 pouces 1U pour switch UniFi Flex Mini 2.5G (+ emplacements Keystone)",
+    "lien_modele_3d": "https://makerworld.com/en/models/1826708-unifi-flex-mini-2-5g-10-rack-mount-with-keystone",
+    "prix_vente_euros": 15,
+    "matiere": "PLA",
+    "images": [],
+    "description": "Façade de montage 1U pour rack 10 pouces permettant de fixer un switch Ubiquiti UniFi USW-Flex-Mini 2.5G tout en profitant d'emplacements Keystone sur le côté pour vos brassages RJ45.\n\n✅ Caractéristiques :\n- Matière : PLA rigide avec finition propre.\n- Format : 1U pour mini-rack 10 pouces.\n- Gain de place maximal grâce aux ports Keystone intégrés en façade.\n\n(Switch UniFi, modules Keystone et rack non inclus). Envoi rapide via Mondial Relay."
+  },
+  {
+    "nom": "Support rack 10 pouces 1U pour switch UniFi USW-Flex (avec option Keystone)",
+    "lien_modele_3d": "https://makerworld.com/en/models/2521345-unifi-usw-flex-10-inch-rack-mount",
+    "prix_vente_euros": 15,
+    "matiere": "PLA",
+    "images": [],
+    "description": "Support de fixation 1U sur-mesure pour intégrer un switch PoE Ubiquiti UniFi USW-Flex dans un rack 10 pouces.\n\nIdéal pour centraliser vos équipements PoE (caméras, bornes Wi-Fi) dans une baie compacte.\n\n✅ Caractéristiques :\n- Matière : PLA haute densité rigide.\n- Format : 1U pour baie 10 pouces.\n- Maintien sécurisé et accès dégagé aux ports.\n\n(Switch USW-Flex et rack non inclus). Envoi rapide via Mondial Relay."
+  },
+  {
+    "nom": "Support double injecteurs PoE++ Ubiquiti (UACC-PoE++) pour rack 10 pouces",
+    "lien_modele_3d": "https://makerworld.com/en/models/3418637-dual-ubiquiti-unifi-uacc-poe-10-inch-rack-mount",
+    "prix_vente_euros": 15,
+    "matiere": "PLA",
+    "images": [],
+    "description": "Support rack 10 pouces permettant de loger proprement deux injecteurs PoE++ Ubiquiti UniFi (UACC-PoE++) côte à côte dans votre baie réseau.\n\nFini les blocs d'alimentation qui pendent derrière le rack !\n\n✅ Caractéristiques :\n- Matière : PLA rigide et soigné.\n- Capacité : 2 injecteurs Ubiquiti UACC-PoE++.\n- Compatible avec toutes les baies standard 10 pouces.\n\n(Injecteurs PoE et câbles non inclus). Envoi rapide en petit colis / Mondial Relay."
+  },
+  {
+    "nom": "Support rack 10 pouces 1U pour Mini-PC Lenovo ThinkCentre Tiny (M720q / M920q / M75q / M90q)",
+    "lien_modele_3d": "https://makerworld.com/en/models/1141511-thinkcentre-10-inch-rackmount",
+    "prix_vente_euros": 15,
+    "matiere": "PLA",
+    "images": [],
+    "description": "Façade de montage complète pour intégrer un Mini-PC Lenovo ThinkCentre Tiny (1L) dans un rack 10 pouces, avec 2 emplacements Keystone en façade (RJ45, HDMI, USB).\n\nLe best-seller absolu pour monter un cluster Proxmox, Home Assistant ou serveur Plex dans un mini-rack !\n\n✅ Caractéristiques :\n- Compatibilité : Lenovo ThinkCentre M710q, M720q, M910q, M920q, M75q, M90q, P3 Tiny.\n- Matière : PLA résistant à la chaleur dégagée par le Mini-PC en charge.\n- 2 emplacements Keystone intégrés pour une façade ultra-propre.\n\n(Mini-PC Lenovo, keystones et rack non inclus). Envoi soigné via Mondial Relay."
+  },
+  {
+    "nom": "Support rack 10 pouces 1U pour Mini-PC Dell OptiPlex Micro (3060 / 3070 / 3080 / 7080 / 7090)",
+    "lien_modele_3d": "https://makerworld.com/en/models/2533485-optiplex-mini-10-rack-mount",
+    "prix_vente_euros": 15,
+    "matiere": "PLA",
+    "images": [],
+    "description": "Support rack 10 pouces sur-mesure pour intégrer un Mini-PC Dell OptiPlex Micro dans votre baie homelab.\n\n✅ Caractéristiques :\n- Compatibilité : Dell OptiPlex Micro séries 3040 / 3050 / 3060 / 3070 / 3080 / 3090 / 5060 / 5070 / 7060 / 7070 / 7080 / 7090 / 7000.\n- Matière : PLA robuste résistant à la température de fonctionnement du PC.\n- Façade épaisse (4 mm) assurant une rigidité parfaite dans le rack.\n\n(Mini-PC Dell et visserie rack non inclus). Envoi rapide via Mondial Relay."
+  },
+  {
+    "nom": "Support rack 10 pouces 1U pour Mini-PC HP EliteDesk / ProDesk Mini (+ Keystone)",
+    "lien_modele_3d": "https://makerworld.com/en/models/1493853-10-rack-mountable-hp-elite-prodesk-with-keystone",
+    "prix_vente_euros": 15,
+    "matiere": "PLA",
+    "images": [],
+    "description": "Façade de montage rack 10 pouces conçue pour les Mini-PC HP EliteDesk 800 G3/G4/G5/G6 Mini et HP ProDesk 400/600 Mini, avec emplacements Keystone intégrés.\n\n✅ Caractéristiques :\n- Compatibilité : HP EliteDesk / ProDesk Mini (format 1L).\n- Matière : PLA résistant à la chaleur.\n- Emplacements Keystone en façade pour centraliser vos connexions réseau ou vidéo.\n\n(Mini-PC HP, keystones et rack non inclus). Envoi rapide par Mondial Relay."
+  },
+  {
+    "nom": "Support rack 10 pouces 1U pour JetKVM (+ jusqu'à 9 emplacements Keystone)",
+    "lien_modele_3d": "https://makerworld.com/en/models/3076187-10-inch-rack-1u-jetkvm-keystones-tested",
+    "prix_vente_euros": 15,
+    "matiere": "PLA",
+    "images": [],
+    "description": "Support rack 10 pouces 1U conçu pour accueillir votre module IP-KVM JetKVM avec maintien sans jeu et emplacements Keystone modulables en façade (versions 1, 2 ou 3 JetKVM disponibles).\n\nIdéal pour administrer à distance vos serveurs homelab tout en gardant un câblage irréprochable.\n\n✅ Caractéristiques :\n- Matière : PLA rigide avec ajustement précis.\n- Format : 1U pour rack 10 pouces.\n- Multiples emplacements Keystone pour vos câbles réseau/HDMI/USB.\n\n(JetKVM, modules Keystone et rack non inclus). Envoi rapide via Mondial Relay."
+  },
+  {
+    "nom": "Tiroir / Support rack 10 pouces 2U pour Raspberry Pi 5 avec HAT NVMe",
+    "lien_modele_3d": "https://makerworld.com/en/models/607649-raspberry-pi5-2u-mini-server-rack-sled-for-nvme",
+    "prix_vente_euros": 15,
+    "matiere": "PLA",
+    "images": [],
+    "description": "Support rack 10 pouces conçu pour intégrer un Raspberry Pi 5 équipé d'une extension SSD NVMe (M.2 HAT) dans une baie serveur compacte.\n\nPermet de glisser et retirer facilement votre Raspberry Pi 5 pour la maintenance sans tout démonter.\n\n✅ Caractéristiques :\n- Matière : PLA haute précision.\n- Compatibilité : Raspberry Pi 5 + M.2 NVMe HAT officiel ou compatible.\n- Accès dégagé aux ports et à la ventilation.\n\n(Raspberry Pi 5, HAT NVMe et visserie M2.5 non inclus). Envoi rapide par Mondial Relay."
+  }
+]
